@@ -106,13 +106,3 @@ Then show hand gestures in front of webcam.
 
 ---
 
-## 👨‍💻 Authors
-
-**Hari Prasath**  
-**Goutam Baskar**
-
----
-
-## 📜 License
-
-This project is developed for educational and research purposes.
